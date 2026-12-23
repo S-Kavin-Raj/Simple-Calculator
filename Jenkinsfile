@@ -11,7 +11,8 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                echo 'GitHub repository checked out'
+                git branch: 'main',
+                    url: 'https://github.com/S-Kavin-Raj/Simple-Calculator.git'
             }
         }
 
